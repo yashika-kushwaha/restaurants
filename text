@@ -1,0 +1,724 @@
+Epicurean Elegance | Luxury Dining Experience
+
+png logo 👇
+<!-- <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍽️</text></svg>"> -->
+
+class text 👇
+
+(nav-container)
+
+<!-- Epicurean<span>Elegance</span> -->
+
+(nav-menu)
+(nav-list)
+(nav-link)
+
+Home
+About
+Menu
+Chef's Special
+Gallery
+Reservations
+
+(nav-cta)
+(btn-reserve)
+
+Reserve Table
+hamburger
+
+(hero-content)
+(hero-text)
+(hero-subtitle)
+
+Experience Culinary Excellence
+
+(hero-title)
+<!-- Epicurean <span class="gold-accent">Elegance</span> -->
+
+(hero-desc )
+Where exquisite flavors meet unparalleled luxury in an atmosphere of timeless sophistication.
+
+(hero-btns)
+(btn-primary)
+
+Explore Menu
+
+(btn-outline)
+Book Experience
+
+(scroll-indicator)
+(scroll-line)
+
+
+section about
+
+(container)
+(section-header)
+(section-subtitle)
+
+Our Story
+
+(section-title)
+<!-- A Legacy of <span class="gold-accent">Culinary Excellence</span> -->
+
+(about-content)
+(about-image)
+(image-frame)
+
+<!-- image-placeholder about-img -->
+
+(about-text)
+
+Established in 2005, Epicurean Elegance has redefined luxury dining with our commitment to exceptional ingredients, masterful techniques, and an atmosphere of refined sophistication.
+
+Our philosophy centers on creating unforgettable dining experiences that engage all senses, from the visual artistry of each dish to the symphony of flavors that unfold with every bite.
+
+(about-highlights)
+(highlight-item)
+(highlight-icon)
+
+
+3 Michelin Stars
+Consistent excellence since 2012
+
+Farm-to-Table
+Local, sustainable ingredients
+
+Curated Cellar
+1,200+ fine wine selections
+
+
+<!-- section menu -->
+
+(section-header)
+
+<!-- Signature <span class="gold-accent">Menu</span> -->
+
+(section-desc)
+
+Each dish is crafted with precision, showcasing the finest seasonal ingredients from around the world.
+
+(enu-filter)
+(filter-btn)
+
+All
+Appetizers
+Main Course
+Desserts
+Crafted Drinks
+
+(menu-grid)
+
+(section chef-section)
+
+Master Chef
+<!-- Chef's <span class="gold-accent">Specialties</span> -->
+
+(chef-content)
+(chef-intro)
+(chef-image)
+
+<!-- (image-placeholder chef-img) -->
+
+(chef-info)
+
+Anton Laurent
+Executive Chef & Proprietor
+
+With over 25 years of experience in Michelin-starred kitchens across Europe, Chef Laurent brings his innovative approach to classic French techniques, creating dishes that are both visually stunning and extraordinarily flavorful.
+
+img 👇
+ <!-- <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='80'%3E%3Cpath d='M20,60 Q50,30 80,60 T140,40' stroke='%23D4AF37' stroke-width='3' fill='none'/%3E%3C/svg%3E" alt="Signature"> -->
+
+(special-dishes-slider)
+(slider-container)
+(slider-track)
+(slider-controls)
+
+<!-- (slider-btn prev) -->
+ <!-- (section gallery) -->
+
+ <!-- Our <span class="gold-accent">Gallery</span> -->
+
+ A glimpse into the artistry and atmosphere that defines the Epicurean Elegance experience.
+
+ <!-- masonry-gallery -->
+
+ (lightbox)
+ (lightbox-content)
+ (lightbox-close)
+ <!-- (Close lightbox) -->
+  (lightbox-image)
+  (lightbox-caption)
+  (Previous image)
+  (lightbox-prev)
+  &times;
+  &#10094;
+  &#10095;
+
+  (reservation)
+
+  Book Your Experience
+  <!-- Make a <span class="gold-accent">Reservation</span> -->
+
+  Secure your table for an unforgettable dining experience. For parties larger than 8, please call us directly.
+
+(  reservation-form-container)
+(form-row)
+
+Dietary restrictions, celebrations, or special occasion notes...
+
+Reserve Table   
+(form-success)
+
+Thank you! Your reservation request has been received. We will confirm your booking via email within 24 hours.
+
+Monday - Thursday
+6:00 PM - 11:00 PM
+
+Friday - Saturday
+5:30 PM - 12:00 AM
+
+Sunday
+5:00 PM - 10:00 PM
+
+Last seating is one hour before closing
+
+(map-card)
+(map-placeholder)
+(map-frame)
+(map-overlay)
+(map-info)
+
+Epicurean Elegance
+
+123 Gourmet Avenue, Culinary District
+(555) 123-4567
+reservations@epicureanelegance.com
+
+(contact-info)
+(contact-item)
+(contact-text)
+
+Valet Parking
+Complimentary for all guests
+
+Public Transit
+Metro Line 5, Gourmet Square Station
+
+(footer-content)
+(footer-brand)
+<!-- Epicurean<span>Elegance</span> -->
+
+Redefining luxury dining through culinary excellence, impeccable service, and an atmosphere of timeless elegance.
+
+(social-icons)
+(footer-links)
+(footer-title)
+
+
+Contact Us
+123 Gourmet Avenue, Culinary District
+(555) 123-4567
+info@epicureanelegance.com
+
+(footer-newsletter)
+
+Stay Updated
+Subscribe for exclusive offers and culinary events.
+
+
+(newsletter-form)
+
+(footer-botto)
+
+<!-- &copy; 2023 Epicurean Elegance. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a> -->
+
+(footer-credits)
+
+Designed with for culinary excellence
+
+
+x
+
+
+
+---------------------------------------------------------------------------------------------------------------------->
+navbar effacts👇
+---------------------------------------------------------------------------------------------------------------------->
+    window.addEventListener('scroll', function() {
+        const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+        
+        if (scrollTop > 100) {
+            navbar.style.padding = '10px 0';
+            navbar.style.background = 'rgba(12, 12, 12, 0.95)';
+        } else {
+            navbar.style.padding = '20px 0';
+            navbar.style.background = 'rgba(12, 12, 12, 0.85)';
+        }
+        
+        lastScrollTop = scrollTop;
+    });
+
+
+
+
+---------------------------------------------------------------------------------------------------------------------->
+normalyyyyyyyyyyyyyyyyyyyy dataaaaaaaaa👇
+---------------------------------------------------------------------------------------------------------------------->
+    const menuData = [
+        {
+            id: 1,
+            title: "Truffle Arancini",
+            price: "$24",
+            category: "appetizer",
+            description: "Crispy saffron risotto balls filled with black truffle and mozzarella, served with wild mushroom sauce.",
+            image: "images/Truffle_Arancini.jpg"
+        },
+        {
+            id: 2,
+            title: "Lobster Bisque",
+            price: "$32",
+            category: "appetizer",
+            description: "Rich and creamy bisque made with Atlantic lobster, brandy, and a touch of saffron.",
+            image: "images/Lobster.jpg"
+        },
+        {
+            id: 3,
+            title: "Wagyu Beef Tenderloin",
+            price: "$89",
+            category: "main",
+            description: "Premium Japanese A5 Wagyu beef served with truffle mashed potatoes and seasonal vegetables.",
+            image: "images/Tenderloin.jpg"
+        },
+        {
+            id: 4,
+            title: "Atlantic Halibut",
+            price: "$58",
+            category: "main",
+            description: "Pan-seared halibut with lemon beurre blanc, asparagus, and herb quinoa.",
+            image: "images/Atlantic.jpg"
+        },
+        {
+            id: 5,
+            title: "Chocolate Soufflé",
+            price: "$22",
+            category: "dessert",
+            description: "Warm dark chocolate soufflé with a molten center, served with vanilla bean ice cream.",
+            image: "images/Chocolate.jpg"
+        },
+        {
+            id: 6,
+            title: "Crème Brûlée",
+            price: "$18",
+            category: "dessert",
+            description: "Classic vanilla bean crème brûlée with a perfectly caramelized sugar crust.",
+            image: "images/CrèmeBrûlée.jpg"
+        },
+        {
+            id: 7,
+            title: "Golden Saffron Martini",
+            price: "$19",
+            category: "drink",
+            description: "Premium vodka infused with saffron, honey, and a hint of lemon.",
+            image: "images/Saffron.jpg"
+        },
+        {
+            id: 8,
+            title: "Vintage Wine Selection",
+            price: "$28+",
+            category: "drink",
+            description: "Curated selection from our 1,200-bottle cellar, featuring rare vintages from around the world.",
+            image: "images/Wine.jpg"
+        }
+    ];
+
+
+
+---------------------------------------------------------------------------------------------------------------------->
+card maintain template 👇
+---------------------------------------------------------------------------------------------------------------------->
+        items.forEach(item => {
+            const menuCard = document.createElement('div');
+            menuCard.className = 'menu-card fade-in';
+            menuCard.dataset.category = item.category;
+            
+            menuCard.innerHTML = `
+                <div class="menu-image" style="background-image: url('${item.image}')"></div>
+                <div class="menu-content">
+                    <div class="menu-header">
+                        <div>
+                            <h4 class="menu-title">${item.title}</h4>
+                            <span class="menu-category">${item.category.charAt(0).toUpperCase() + item.category.slice(1)}</span>
+                        </div>
+                        <div class="menu-price">${item.price}</div>
+                    </div>
+                    <p class="menu-desc">${item.description}</p>
+                </div>
+            `;
+            
+            menuGrid.appendChild(menuCard);
+        });
+
+
+
+---------------------------------------------------------------------------------------------------------------------->
+Filter functionality for click 👇
+---------------------------------------------------------------------------------------------------------------------->
+    
+    filterBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+            // Update active button
+            filterBtns.forEach(b => b.classList.remove('active'));
+            this.classList.add('active');
+            
+            const filter = this.dataset.filter;
+            
+            if (filter === 'all') {
+                renderMenuItems(menuData);
+            } else {
+                const filteredItems = menuData.filter(item => item.category === filter);
+                renderMenuItems(filteredItems);
+            }
+        });
+    });
+
+
+---------------------------------------------------------------------------------------------------------------------->
+CHEF'S SPECIAL SLIDER data  👇
+---------------------------------------------------------------------------------------------------------------------->
+    const dishSlides = [
+        {
+            name: "Truffle-Encrusted Dover Sole",
+            ingredients: "Dover sole, black truffle, butter, chives, lemon",
+            description: "A delicate whole Dover sole encrusted with black truffle shavings and pan-seared to perfection. Served with a lemon butter sauce and seasonal vegetables.",
+            image: "images/Encrusted.jpg"
+        },
+        {
+            name: "Herb-Crusted Rack of Lamb",
+            ingredients: "New Zealand lamb, rosemary, thyme, garlic, Dijon mustard",
+            description: "A perfectly cooked rack of lamb with a herb crust, served with roasted garlic mashed potatoes and a red wine reduction.",
+            image: "images/Crusted.jpg"
+        },
+        {
+            name: "Wild Mushroom Risotto",
+            ingredients: "Arborio rice, wild mushrooms, Parmesan, white wine, truffle oil",
+            description: "Creamy risotto made with a variety of wild foraged mushrooms, finished with truffle oil and aged Parmesan.",
+            image: "images/Mushroom.jpg"
+        }
+    ];
+
+---------------------------------------------------------------------------------------------------------------------->
+CHEF'S SPECIAL SLIDER function code   👇
+---------------------------------------------------------------------------------------------------------------------->
+        function renderSlides() {
+        sliderTrack.innerHTML = '';
+        
+        dishSlides.forEach((slide, index) => {
+            const slideElement = document.createElement('div');
+            slideElement.className = 'dish-slide';
+            slideElement.innerHTML = `
+                <div class="dish-image" style="background-image: url('${slide.image}')"></div>
+                <div class="dish-info">
+                    <h3 class="dish-name">${slide.name}</h3>
+                    <p class="dish-ingredients"><strong>Ingredients:</strong> ${slide.ingredients}</p>
+                    <p class="dish-desc">${slide.description}</p>
+                    <div class="chef-note">
+                        <p><em>"A harmonious balance of earthy flavors with a luxurious finish." - Chef Laurent</em></p>
+                    </div>
+                </div>
+            `;
+            
+            sliderTrack.appendChild(slideElement);
+        });
+        
+        updateSlider();
+    }
+    
+
+---------------------------------------------------------------------------------------------------------------------->
+GALLERY LIGHTBOX data 👇
+---------------------------------------------------------------------------------------------------------------------->
+    const galleryData = [
+        {
+            src: "images/bg.png",
+            caption: "Our main dining room with evening ambiance"
+        },
+        {
+            src: "images/g2.png",
+            caption: "The chef's table experience"
+        },
+        {
+            src: "images/g3.png",
+            caption: "Seasonal tasting menu presentation"
+        },
+        {
+            src: "images/g4.png",
+            caption: "Plated dish from our signature menu"
+        },
+        {
+            src: "images/g5.png",
+            caption: "Wine cellar with rare vintages"
+        },
+        {
+            src: "images/g6.png",
+            caption: "Private dining room for special occasions"
+        }
+    ];
+
+
+
+---------------------------------------------------------------------------------------------------------------------->
+declear data 👇
+---------------------------------------------------------------------------------------------------------------------->
+    const masonryGallery = document.querySelector('.masonry-gallery');
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImage = document.querySelector('.lightbox-image');
+    const lightboxCaption = document.querySelector('.lightbox-caption');
+    const lightboxClose = document.querySelector('.lightbox-close');
+    const lightboxPrev = document.querySelector('.lightbox-prev');
+    const lightboxNext = document.querySelector('.lightbox-next');
+    let currentImageIndex = 0;
+
+__________________________________________________
+        galleryData.forEach((item, index) => {
+            const galleryItem = document.createElement('div');
+            galleryItem.className = 'gallery-item fade-in';
+            galleryItem.innerHTML = `
+                <img src="${item.src}" alt="Restaurant image ${index + 1}" class="gallery-img" data-index="${index}">
+                <div class="gallery-overlay">
+                    <p>${item.caption}</p>
+                </div>
+            `;
+            
+            masonryGallery.appendChild(galleryItem);
+        });
+
+__________________________________________________    function openLightbox(index) {
+        currentImageIndex = index;
+        lightboxImage.src = galleryData[currentImageIndex].src;
+        lightboxCaption.textContent = galleryData[currentImageIndex].caption;
+        lightbox.classList.add('active');
+        document.body.style.overflow = 'hidden';
+    }
+
+---------------------------------------------------------------------------------------------------------------------->
+REVIEWS SLIDER data 👇
+---------------------------------------------------------------------------------------------------------------------->
+    const reviewsData = [
+        {
+            name: "Michael Rodriguez",
+            role: "Food Critic, Culinary Times",
+            rating: 5,
+            text: "Epicurean Elegance redefines fine dining. Each dish is not only visually stunning but tells a story through flavor. The wagyu beef tenderloin was the best I've had in my 20-year career.",
+            avatar: "images/h1.png"
+        },
+        {
+            name: "Sophia Chen",
+            role: "Michelin Guide Reviewer",
+            rating: 5,
+            text: "From the moment you enter, you're transported to a world of culinary excellence. The attention to detail, from service to presentation, is unmatched. An extraordinary dining experience.",
+            avatar: "images/h2.png"
+        },
+        {
+            name: "James Wilson",
+            role: "Regular Patron",
+            rating: 5,
+            text: "I've celebrated many special occasions here, and each time exceeds expectations. The truffle arancini is life-changing, and the wine pairing recommendations are always perfect.",
+            avatar: "images/h3.png"
+        }
+    ];
+
+    ------------------------------------------------------------------------------------------------
+
+        reviewsData.forEach((review, index) => {
+            // Create review card
+            const reviewCard = document.createElement('div');
+            reviewCard.className = 'review-card';
+            
+            // Generate star rating
+            let stars = '';
+            for (let i = 0; i < 5; i++) {
+                stars += i < review.rating ? '<i class="fas fa-star"></i>' : '<i class="far fa-star"></i>';
+            }
+            
+            reviewCard.innerHTML = `
+                <div class="review-rating">${stars}</div>
+                <p class="review-text">"${review.text}"</p>
+                <div class="review-author">
+                    <div class="author-avatar" style="background-image: url('${review.avatar}')"></div>
+                    <div class="author-info">
+                        <h5>${review.name}</h5>
+                        <p>${review.role}</p>
+                    </div>
+                </div>
+            `;
+            
+            reviewsTrack.appendChild(reviewCard);
+            
+            // Create dot
+            const dot = document.createElement('div');
+            dot.className = `dot ${index === 0 ? 'active' : ''}`;
+            dot.dataset.index = index;
+            sliderDots.appendChild(dot);
+            
+            // Add click event to dot
+            dot.addEventListener('click', function() {
+                currentReview = parseInt(this.dataset.index);
+                updateReviewsSlider();
+            });
+        });
+
+
+
+---------------------------------------------------------------------------------------------------------------------->
+RESERVATION FORM VALIDATION code  data 👇
+---------------------------------------------------------------------------------------------------------------------->
+    const reservationForm = document.getElementById('reservationForm');
+    const formSuccess = document.getElementById('formSuccess');
+    
+    reservationForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        let isValid = true;
+        
+        // Reset errors
+        document.querySelectorAll('.form-error').forEach(error => {
+            error.textContent = '';
+        });
+        
+        // Validate name
+        const nameInput = document.getElementById('name');
+        if (!nameInput.value.trim()) {
+            document.querySelector('#name + .form-error').textContent = 'Please enter your name';
+            isValid = false;
+        }
+        
+        // Validate email
+        const emailInput = document.getElementById('email');
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailInput.value.trim()) {
+            document.querySelector('#email + .form-error').textContent = 'Please enter your email';
+            isValid = false;
+        } else if (!emailRegex.test(emailInput.value)) {
+            document.querySelector('#email + .form-error').textContent = 'Please enter a valid email address';
+            isValid = false;
+        }
+        
+        // Validate phone
+        const phoneInput = document.getElementById('phone');
+        if (!phoneInput.value.trim()) {
+            document.querySelector('#phone + .form-error').textContent = 'Please enter your phone number';
+            isValid = false;
+        }
+        
+        // Validate guests
+        const guestsInput = document.getElementById('guests');
+        if (!guestsInput.value) {
+            document.querySelector('#guests + .form-error').textContent = 'Please select number of guests';
+            isValid = false;
+        }
+        
+        // Validate date
+        const dateInput = document.getElementById('date');
+        if (!dateInput.value) {
+            document.querySelector('#date + .form-error').textContent = 'Please select a date';
+            isValid = false;
+        } else {
+            const selectedDate = new Date(dateInput.value);
+            const today = new Date();
+            today.setHours(0, 0, 0, 0);
+            
+            if (selectedDate < today) {
+                document.querySelector('#date + .form-error').textContent = 'Please select a future date';
+                isValid = false;
+            }
+        }
+        
+        // Validate time
+        const timeInput = document.getElementById('time');
+        if (!timeInput.value) {
+            document.querySelector('#time + .form-error').textContent = 'Please select a time';
+            isValid = false;
+        }
+        
+        if (isValid) {
+            // Show success message
+            formSuccess.classList.add('active');
+            
+            // Reset form after 5 seconds
+            setTimeout(() => {
+                reservationForm.reset();
+                formSuccess.classList.remove('active');
+            }, 5000);
+            
+            // In a real application, you would send the form data to a server here
+            console.log('Form submitted successfully:', {
+                name: nameInput.value,
+                email: emailInput.value,
+                phone: phoneInput.value,
+                guests: guestsInput.value,
+                date: dateInput.value,
+                time: timeInput.value,
+                specialRequests: document.getElementById('special-requests').value
+            });
+        }
+    });
+
+
+
+---------------------------------------------------------------------------------------------------------------------->
+SCROLL ANIMATIONS  data 👇
+---------------------------------------------------------------------------------------------------------------------->
+    function checkScroll() {
+        const fadeElements = document.querySelectorAll('.fade-in');
+        
+        fadeElements.forEach(element => {
+            const elementTop = element.getBoundingClientRect().top;
+            const windowHeight = window.innerHeight;
+            
+            if (elementTop < windowHeight - 100) {
+                element.classList.add('visible');
+            }
+        });
+    }
+    
+---------------------------------------------------------------------------------------------------------------------->
+ACTIVE NAV LINK ON SCROLL code  data 👇
+---------------------------------------------------------------------------------------------------------------------->
+    function updateActiveNavLink() {
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-link');
+        
+        let currentSection = '';
+        
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop - 100;
+            const sectionHeight = section.clientHeight;
+            
+            if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
+                currentSection = section.getAttribute('id');
+            }
+        });
+        
+        navLinks.forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('href') === `#${currentSection}`) {
+                link.classList.add('active');
+            }
+        });
+    }
+
+
+---------------------------------------------------------------------------------------------------------------------->
+Set minimum date for reservation form to today code  data 👇
+---------------------------------------------------------------------------------------------------------------------->
+    const today = new Date().toISOString().split('T')[0];
+    document.getElementById('date').min = today;
+    
+    // Set default date to tomorrow
+    const tomorrow = new Date();
+    tomorrow.setDate(tomorrow.getDate() + 1);
+    document.getElementById('date').value = tomorrow.toISOString().split('T')[0];
+
+x

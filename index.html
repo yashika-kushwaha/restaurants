@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Epicurean Elegance | Luxury Dining Experience</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/svg+xml" href="images/utensils-solid-full.svg">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Epicurean<span>Elegance</span></a>
+            <div class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#menu" class="nav-link">Menu</a></li>
+                    <li><a href="#chefs" class="nav-link">Chef's Special</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#reservation" class="nav-link">Reservations</a></li>
+                </ul>
+                <div class="nav-cta">
+                    <a href="#reservation" class="btn btn-reserve">Reserve Table</a>
+                </div>
+            </div>
+            <button class="hamburger" aria-label="Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h3 class="hero-subtitle">Experience Culinary Excellence</h3>
+                <h1 class="hero-title">Epicurean <span class="gold-accent">Elegance</span></h1>
+                <p class="hero-desc">Where exquisite flavors meet unparalleled luxury in an atmosphere of timeless
+                    sophistication.</p>
+                <div class="hero-btns">
+                    <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                    <a href="#reservation" class="btn btn-outline">Book Experience</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-subtitle">Our Story</h2>
+                <h3 class="section-title">A Legacy of <span class="gold-accent">Culinary Excellence</span></h3>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-frame">
+                        <div class="image-placeholder about-img"></div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <p>Established in 2005, Epicurean Elegance has redefined luxury dining with our commitment to
+                        exceptional ingredients, masterful techniques, and an atmosphere of refined sophistication.</p>
+                    <p>Our philosophy centers on creating unforgettable dining experiences that engage all senses, from
+                        the visual artistry of each dish to the symphony of flavors that unfold with every bite.</p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <i class="fas fa-award"></i>
+                            </div>
+                            <div class="highlight-text">
+                                <h4>3 Michelin Stars</h4>
+                                <p>Consistent excellence since 2012</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <i class="fas fa-seedling"></i>
+                            </div>
+                            <div class="highlight-text">
+                                <h4>Farm-to-Table</h4>
+                                <p>Local, sustainable ingredients</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <i class="fas fa-wine-glass-alt"></i>
+                            </div>
+                            <div class="highlight-text">
+                                <h4>Curated Cellar</h4>
+                                <p>1,200+ fine wine selections</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="section menu">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-subtitle">Culinary Artistry</h2>
+                <h3 class="section-title">Signature <span class="gold-accent">Menu</span></h3>
+                <p class="section-desc">Each dish is crafted with precision, showcasing the finest seasonal ingredients
+                    from around the world.</p>
+            </div>
+            <div class="menu-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="appetizer">Appetizers</button>
+                <button class="filter-btn" data-filter="main">Main Course</button>
+                <button class="filter-btn" data-filter="dessert">Desserts</button>
+                <button class="filter-btn" data-filter="drink">Crafted Drinks</button>
+            </div>
+            <div class="menu-grid">
+                <!-- Menu items will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Chef's Special Section -->
+    <section id="chefs" class="section chef-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-subtitle">Master Chef</h2>
+                <h3 class="section-title">Chef's <span class="gold-accent">Specialties</span></h3>
+            </div>
+            <div class="chef-content">
+                <div class="chef-intro">
+                    <div class="chef-image">
+                        <div class="image-placeholder chef-img"></div>
+                    </div>
+                    <div class="chef-info">
+                        <h4 class="chef-name">Anton Laurent</h4>
+                        <p class="chef-title">Executive Chef & Proprietor</p>
+                        <p class="chef-bio">With over 25 years of experience in Michelin-starred kitchens across Europe,
+                            Chef Laurent brings his innovative approach to classic French techniques, creating dishes
+                            that are both visually stunning and extraordinarily flavorful.</p>
+                        <div class="chef-signature">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='80'%3E%3Cpath d='M20,60 Q50,30 80,60 T140,40' stroke='%23D4AF37' stroke-width='3' fill='none'/%3E%3C/svg%3E"
+                                alt="Signature">
+                        </div>
+                    </div>
+                </div>
+                <div class="special-dishes-slider">
+                    <div class="slider-container">
+                        <div class="slider-track">
+                            <!-- Dish slides will be populated by JavaScript -->
+                        </div>
+                    </div>
+                    <div class="slider-controls">
+                        <button class="slider-btn prev" aria-label="Previous dish">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button class="slider-btn next" aria-label="Next dish">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-subtitle">Visual Feast</h2>
+                <h3 class="section-title">Our <span class="gold-accent">Gallery</span></h3>
+                <p class="section-desc">A glimpse into the artistry and atmosphere that defines the Epicurean Elegance
+                    experience.</p>
+            </div>
+            <div class="masonry-gallery">
+                <!-- Gallery items will be populated by JavaScript -->
+            </div>
+        </div>
+        <!-- Lightbox Modal -->
+        <div class="lightbox" id="lightbox">
+            <div class="lightbox-content">
+                <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+                <img class="lightbox-image" src="" alt="">
+                <div class="lightbox-caption"></div>
+                <button class="lightbox-prev" aria-label="Previous image">&#10094;</button>
+                <button class="lightbox-next" aria-label="Next image">&#10095;</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservation" class="section reservation">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-subtitle">Book Your Experience</h2>
+                <h3 class="section-title">Make a <span class="gold-accent">Reservation</span></h3>
+                <p class="section-desc">Secure your table for an unforgettable dining experience. For parties larger
+                    than 8, please call us directly.</p>
+            </div>
+            <div class="reservation-form-container">
+                <form class="reservation-form" id="reservationForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                            <span class="form-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="form-error"></span>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                            <span class="form-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">Number of Guests *</label>
+                            <select id="guests" name="guests" required>
+                                <option value="" disabled selected>Select</option>
+                                <option value="1">1 Person</option>
+                                <option value="2">2 People</option>
+                                <option value="3">3 People</option>
+                                <option value="4">4 People</option>
+                                <option value="5">5 People</option>
+                                <option value="6">6 People</option>
+                                <option value="7">7 People</option>
+                                <option value="8">8 People</option>
+                                <option value="9+">9+ People (Please call)</option>
+                            </select>
+                            <span class="form-error"></span>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">Date *</label>
+                            <input type="date" id="date" name="date" required>
+                            <span class="form-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="time">Time *</label>
+                            <select id="time" name="time" required>
+                                <option value="" disabled selected>Select</option>
+                                <option value="18:00">6:00 PM</option>
+                                <option value="18:30">6:30 PM</option>
+                                <option value="19:00">7:00 PM</option>
+                                <option value="19:30">7:30 PM</option>
+                                <option value="20:00">8:00 PM</option>
+                                <option value="20:30">8:30 PM</option>
+                                <option value="21:00">9:00 PM</option>
+                            </select>
+                            <span class="form-error"></span>
+                        </div>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="special-requests">Special Requests</label>
+                        <textarea id="special-requests" name="special-requests" rows="4"
+                            placeholder="Dietary restrictions, celebrations, or special occasion notes..."></textarea>
+                    </div>
+                    <div class="form-submit">
+                        <button type="submit" class="btn btn-primary">Reserve Table</button>
+                    </div>
+                    <div class="form-success" id="formSuccess">
+                        <i class="fas fa-check-circle"></i>
+                        <p>Thank you! Your reservation request has been received. We will confirm your booking via email
+                            within 24 hours.</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section reviews">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-subtitle">Testimonials</h2>
+                <h3 class="section-title">Guest <span class="gold-accent">Reviews</span></h3>
+            </div>
+            <div class="reviews-slider">
+                <div class="reviews-track">
+                    <!-- Review cards will be populated by JavaScript -->
+                </div>
+                <div class="slider-dots">
+                    <!-- Dots will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hours & Location Section -->
+    <section class="section hours-location">
+        <div class="container">
+            <div class="hl-grid">
+                <div class="opening-hours">
+                    <div class="section-header">
+                        <h3 class="section-title">Opening <span class="gold-accent">Hours</span></h3>
+                    </div>
+                    <div class="hours-card">
+                        <div class="hours-row">
+                            <span class="day">Monday - Thursday</span>
+                            <span class="time">6:00 PM - 11:00 PM</span>
+                        </div>
+                        <div class="hours-row">
+                            <span class="day">Friday - Saturday</span>
+                            <span class="time">5:30 PM - 12:00 AM</span>
+                        </div>
+                        <div class="hours-row">
+                            <span class="day">Sunday</span>
+                            <span class="time">5:00 PM - 10:00 PM</span>
+                        </div>
+                        <div class="hours-note">
+                            <p><i class="fas fa-info-circle"></i> Last seating is one hour before closing</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="location-map">
+                    <div class="section-header">
+                        <h3 class="section-title">Our <span class="gold-accent">Location</span></h3>
+                    </div>
+                    <div class="map-card">
+                        <div class="map-placeholder">
+                            <div class="map-frame">
+                                <div class="map-overlay">
+                                    <div class="map-info">
+                                        <h4>Epicurean Elegance</h4>
+                                        <p><i class="fas fa-map-marker-alt"></i> 123 Gourmet Avenue, Culinary District
+                                        </p>
+                                        <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                                        <p><i class="fas fa-envelope"></i> reservations@epicureanelegance.com</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <i class="fas fa-car"></i>
+                                <div class="contact-text">
+                                    <h5>Valet Parking</h5>
+                                    <p>Complimentary for all guests</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-subway"></i>
+                                <div class="contact-text">
+                                    <h5>Public Transit</h5>
+                                    <p>Metro Line 5, Gourmet Square Station</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">Epicurean<span>Elegance</span></a>
+                    <p class="footer-desc">Redefining luxury dining through culinary excellence, impeccable service, and
+                        an atmosphere of timeless elegance.</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="youtube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#chefs">Chef's Table</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#reservation">Reservations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4 class="footer-title">Contact Us</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Gourmet Avenue, Culinary District</p>
+                        <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                        <p><i class="fas fa-envelope"></i> info@epicureanelegance.com</p>
+                    </div>
+                </div>
+                <div class="footer-newsletter">
+                    <h4 class="footer-title">Stay Updated</h4>
+                    <p>Subscribe for exclusive offers and culinary events.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit" class="btn-newsletter">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Epicurean Elegance. All rights reserved. | <a href="#">Privacy Policy</a> | <a
+                        href="#">Terms of Service</a></p>
+                <p class="footer-credits">Designed with <i class="fas fa-heart"></i> for culinary excellence</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
